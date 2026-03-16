@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Food Logger</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Daily Food Logger</h1>
+            <input type="date" id="date-picker">
+        </header>
+
+        <form id="food-form">
+            <div class="form-row">
+                <input type="text" id="food-name" placeholder="What did you eat?" required>
+                <input type="number" id="calories" placeholder="Calories" min="0">
+                <select id="meal-type">
+                    <option value="breakfast">Breakfast</option>
+                    <option value="lunch">Lunch</option>
+                    <option value="dinner">Dinner</option>
+                    <option value="snack">Snack</option>
+                </select>
+                <button type="submit">Add</button>
+            </div>
+        </form>
+
+        <div id="summary" class="summary">
+            <span id="total-items">0 items</span>
+            <span id="total-calories">0 cal</span>
+        </div>
+
+        <div id="food-list"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
